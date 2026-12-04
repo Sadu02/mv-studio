@@ -481,10 +481,11 @@ footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);display:flex;
 const TRACKS=[
  {t:'Joker',f:'assets/joker.mp3',img:'assets/covers/joker.jpg',fy:.45,g:'#D7262B',sub:'sombre, cinématique',bg:'#1B1D1F',fl:'#3F7A3A',fg:'#F1EEE8',gt:'#D7262B26'},
  {t:'Chica',f:'assets/brazil.mp3',img:'assets/covers/chica.jpg',fy:.38,g:'#E8C61A',sub:'chaud, rythmé, solaire',bg:'#1a1606',fl:'#E8C61A',fg:'#F6F2EA',gt:'#E8C61A22'},
- {t:'Opera',f:null,link:'https://on.soundcloud.com/q4Z1Z4N7alJxe9h0Fz',img:'assets/covers/opera.jpg',fy:.66,g:'#C9A45C',sub:'lyrique, dramatique, grandiose',bg:'#1C0A08',fl:'#9E1B1F',fg:'#F3DDB0',gt:'#C9A45C22'},
- {t:'Zumba',f:null,link:'https://on.soundcloud.com/GsnjhVsqBosy6Jht4K',img:'assets/covers/zumba.jpg',fy:1,g:'#761A3A',sub:'festif, latino, énergique',bg:'#FDFBB9',fl:'#761A3A',fg:'#761A3A',gt:'#761A3A1c'},
+ {t:'Opera',f:'assets/opera.mp3',img:'assets/covers/opera.jpg',fy:.66,g:'#C9A45C',sub:'lyrique, dramatique, grandiose',bg:'#1C0A08',fl:'#9E1B1F',fg:'#F3DDB0',gt:'#C9A45C22'},
+ {t:'Zumba',f:'assets/zumba.mp3',img:'assets/covers/zumba-2.jpg',fy:.6,g:'#4A75C4',sub:'drill, festif, énergique',bg:'#1F3F7A',fl:'#761F35',fg:'#F6F2EA',gt:'#ffffff1a'},
  {t:'Don’t Play',f:'assets/dontplay.mp3',img:'assets/covers/dontplay.jpg',fy:.47,g:'#EDE6D6',sub:'drill, sample Fivio Foreign',bg:'#111111',fl:'#2A2A2A',fg:'#EDE6D6',gt:'#EDE6D614'},
- {t:'Jersey',f:'assets/jersey.mp3',img:'assets/covers/jersey-noir.jpg',fy:.4,g:'#C9A227',sub:'jersey club, kicks qui rebondissent',bg:'#050505',fl:'#C9A227',fg:'#F2F2F0',gt:'#ffffff14'}];
+ {t:'Jersey',f:'assets/jersey.mp3',img:'assets/covers/jersey-noir.jpg',fy:.4,g:'#C9A227',sub:'jersey club, kicks qui rebondissent',bg:'#050505',fl:'#C9A227',fg:'#F2F2F0',gt:'#ffffff14'},
+ {t:'Brazil',f:'assets/brazil-phonk.mp3',img:'assets/covers/brazil.jpg',fy:.5,g:'#009C3B',sub:'phonk drill, brésilien',bg:'#009C3B',fl:'#FEDD00',fg:'#F6F8FB',gt:'#00277633'}];
 const covHTML=x=>x.img?`<img src="${x.img}" style="object-position:50% ${x.fy*100}%" alt="Pochette de ${esc(x.t)}" loading="lazy">`:`<span>${esc(x.t.toUpperCase())}</span>`;
 document.getElementById('yr').textContent=new Date().getFullYear();
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
